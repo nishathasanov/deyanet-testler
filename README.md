@@ -2,4 +2,4 @@
 
 Onlayn: https://nishathasanov.github.io/deyanet-testler/
 
-Versiya: v6.46. Bu repo avtomatik yenilənir (əsas layihə gizli repodadır).
+Versiya: v6.47. Bu repo avtomatik yenilənir (əsas layihə gizli repodadır).
